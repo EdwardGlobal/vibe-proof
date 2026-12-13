@@ -60,7 +60,25 @@ AI 写完代码最喜欢汇报“测试全部通过”或“接口返回 200 OK�
 
 ## 安装方法
 
-### 简体中文版（`zh-CN/`）
+### 方式一：直接复制粘贴给你的 AI Agent（推荐）
+
+点击代码块右上角复制，直接发给你的 AI Agent（Antigravity、Codex、Claude Code、Cursor 等）：
+
+**安装简体中文版（`zh-CN/`）：**
+
+```text
+请帮我安装 GitHub 仓库 https://github.com/EdwardGlobal/vibe-proof 中的中文版 vibe-proof Skill（读取仓库的 zh-CN/SKILL.md 和 zh-CN/references/ 目录），安装到我的 Agent Skills 目录并完成注册。
+```
+
+**安装英文版（根目录）：**
+
+```text
+请帮我安装 GitHub 仓库 https://github.com/EdwardGlobal/vibe-proof 根目录下的英文版 vibe-proof Skill（读取根目录的 SKILL.md 和 references/ 目录），安装到我的 Agent Skills 目录并完成注册。
+```
+
+### 方式二：命令行安装
+
+**简体中文版（`zh-CN/`）：**
 
 ```bash
 npx skills add EdwardGlobal/vibe-proof --path zh-CN
@@ -72,7 +90,7 @@ npx skills add EdwardGlobal/vibe-proof --path zh-CN
 python install-personal-skill.py --repo EdwardGlobal/vibe-proof --path zh-CN
 ```
 
-### 英文版（默认根目录）
+**英文版（默认根目录）：**
 
 ```bash
 npx skills add EdwardGlobal/vibe-proof
